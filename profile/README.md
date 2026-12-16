@@ -73,12 +73,12 @@ All publicly released projects will be reviewed for security, confidentiality, a
 
 ## Connect With Us
 
-Website: https://imperialcyberx.in
+Website: https://imperialcyberx.com
 
 GitHub: https://github.com/Imperial-CyberX
 
-Business Enquiries:founder@imperialcyberx.in
-### support@imperialcyberx.in
+Business Enquiries:founder@imperialcyberx.com
+### support@imperialcyberx.com
 ### support@imperialx.tech
 
 We welcome professional enquiries, research discussions, and opportunities for meaningful technical collaboration.
