@@ -79,7 +79,6 @@ GitHub: https://github.com/Imperial-CyberX
 
 Business Enquiries:founder@imperialcyberx.com
 ### support@imperialcyberx.com
-### support@imperialx.tech
 
 We welcome professional enquiries, research discussions, and opportunities for meaningful technical collaboration.
 
