@@ -73,7 +73,7 @@ All publicly released projects will be reviewed for security, confidentiality, a
 
 ## Connect With Us
 
-Website: https://imperialcyberx.com
+Website: https://www.imperialcyberx.com
 
 GitHub: https://github.com/Imperial-CyberX
 
