@@ -20,7 +20,7 @@ Three long-term platforms extending our systems and security work beyond everyda
 ### ICX Health — Clinical Data & Trust
 Calm, dependable software for healthcare teams managing sensitive patient records—built around strict access boundaries, clear audit trails, and workable privacy controls.
 
-### ICX Energy — Grid Resilience & Operations
+### ICX Fusion — Grid Resilience & Operations
 Monitoring, telemetry integrity, and operational controls for distributed energy sites, designed to stay steady across uneven networks and remote hardware.
 
 ### ICX Sense — Connected Field Systems
