@@ -1,91 +1,54 @@
-# IMPERIAL CYBERX
+# Imperial CyberX
 
-### Engineering Technology. Securing Tomorrow.
-### Secure Technology Built To Scale.
-Cybersecurity · Software Engineering · Cloud Infrastructure · Research & Development
+We build software products, cloud infrastructure, and applied security research from Bengaluru, India.
 
----
+Most of our work happens where privacy and reliability can't be afterthoughts—encrypted collaboration, structured data intake, network visibility, and systems that behave predictably in production. This organization holds our engineering projects, technical documentation, and public research work.
 
-## About Us
+## Products
 
-Imperial CyberX is a cybersecurity and technology engineering enterprise focused on building secure, reliable, and practical digital solutions.
+| Product | Stage | Overview |
+| :--- | :--- | :--- |
+| **[ICX Forms](https://www.imperialcyberx.com/icx-forms)** | Invite rollout | Private form endpoints that encrypt sensitive fields in the browser, validate payloads at the edge against strict JSON schemas, sign outbound webhooks with HMAC-SHA256, and support ephemeral relay with no resting personal data. |
+| **[ICX Meet](https://www.imperialcyberx.com/icx-meet)** | Invite rollout | Browser-based video rooms built for focused working meetings—up to 20 participants, 3-hour sessions, adaptive HD video, and guest links that open with no sign-up. |
+| **SATX3** | Early architecture | Operational telemetry and systems monitoring interface for infrastructure teams. |
+| **Intelligent Cloud Platform** | In development | Security operations software for private corporate networks, pairing visibility and identity analysis with evidence correlation and controlled response. |
 
-Our work spans cybersecurity, software development, cloud infrastructure, network engineering, and emerging technologies.
+## On the roadmap for 2027
 
-We believe technology should solve real problems. Every project begins with understanding the challenge, evaluating the available approaches, and developing solutions that balance security, performance, and long-term reliability.
+Three long-term platforms extending our systems and security work beyond everyday office software.
 
-Our GitHub organization brings together our engineering activities, selected development projects, technical resources, and research initiatives.
+### ICX Health — Clinical Data & Trust
+Calm, dependable software for healthcare teams managing sensitive patient records—built around strict access boundaries, clear audit trails, and workable privacy controls.
 
-## What We Do
+### ICX Energy — Grid Resilience & Operations
+Monitoring, telemetry integrity, and operational controls for distributed energy sites, designed to stay steady across uneven networks and remote hardware.
 
-### Cybersecurity Engineering
-We explore practical approaches to vulnerability assessment, network security, intrusion detection, threat analysis, and secure system development.
+### ICX Sense — Connected Field Systems
+Device identity, signed telemetry, and edge reliability for physical sensors and industrial environments where readings need to be trustworthy before anyone acts on them.
 
-### Software Development
-Our engineering interests include web applications, business management platforms, automation tools, and software systems designed with usability, maintainability, and security in mind.
+## Research
 
-### Cloud & Infrastructure
-We work with cloud technologies, infrastructure management, secure deployment practices, and modern application architectures.
+Through the [ICX Research Lab](https://www.imperialcyberx.com/research), we run documented experiments and write openly about where modern systems fail:
 
-### Network Engineering
-Our technical activities include network analysis, monitoring, infrastructure security, and secure communication systems.
+- **AI Engineering & Assurance** — Evaluating model interfaces, training workflows, and tool-using systems inside well-defined operating bounds.
+- **Autonomous Cyber Defence** — Alert triage, evidence correlation, and keeping human judgment in the loop during incident response.
+- **Cyber-Physical Systems** — Low-power networks (including LoRaWAN telemetry), edge constraints, and long-lived field infrastructure.
 
-### AI & Emerging Technologies
-We investigate how artificial intelligence, machine learning, and automation can support engineering workflows and address security challenges.
+Public repositories go through confidentiality, security, and licensing review before release. Technical manuals live in our [documentation](https://www.imperialcyberx.com/docs), and longer write-ups go out on our [blog](https://www.imperialcyberx.com/blogs).
 
----
+## Security & disclosure
 
-## ICX LAB | Research & Development
+Please report vulnerabilities affecting our public infrastructure through [www.imperialcyberx.com/security](https://www.imperialcyberx.com/security). We publish an RFC 9116 policy at `/.well-known/security.txt`, provide a PGP key for encrypted submissions, and aim to acknowledge valid reports within 24 hours.
 
-ICX LAB is the research and experimental engineering initiative of Imperial CyberX.
+We do not run a public bug bounty program or approve ad-hoc testing requests. For urgent escalations, copy `operations@imperialcyberx.com`.
 
-Our research interests include digital forensics, network traffic analysis, intrusion detection systems, cybersecurity automation, and intelligent security technologies.
+## Contact
 
-Through ICX LAB, we aim to explore new ideas, develop working prototypes, evaluate technical methods, and document meaningful research findings.
-
-Selected projects and research implementations will be made available through our GitHub repositories when they are ready for public release.
-
----
-
-## Engineering Principles
-
-Our approach is guided by four principles:
-
-Security by Design — Considering security throughout development.
-
-Practical Innovation — Building solutions that address meaningful challenges.
-
-Engineering Quality — Prioritizing reliability, maintainability, and responsible development.
-
-Continuous Research — Learning, experimenting, and improving through technical investigation.
+- **Website:** [www.imperialcyberx.com](https://www.imperialcyberx.com)
+- **Capabilities:** [www.imperialcyberx.com/solutions](https://www.imperialcyberx.com/solutions)
+- **Founder & partnerships:** `founder@imperialcyberx.com`
+- **General enquiries:** `support@imperialcyberx.com`
 
 ---
 
-## Open-Source Contributions
-
-We believe technical knowledge grows through responsible collaboration.
-
-As our engineering initiatives develop, we intend to share selected tools, documentation, research implementations, and educational resources with the wider technical community.
-
-All publicly released projects will be reviewed for security, confidentiality, and appropriate licensing.
-
----
-
-## Connect With Us
-
-Website: https://www.imperialcyberx.com
-
-GitHub: https://github.com/Imperial-CyberX
-
-Business Enquiries:founder@imperialcyberx.com
-### support@imperialcyberx.com
-
-We welcome professional enquiries, research discussions, and opportunities for meaningful technical collaboration.
-
----
-
-IMPERIAL CYBERX
-### Secure Technology Built To Scale.
-### Engineering Technology. Securing Tomorrow.
-
-© Imperial CyberX. All rights reserved.
+*For Life · For Nature · For the Future*
